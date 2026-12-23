@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>SparkBuild · 개인정보 처리방침</title>
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="../index.html">SparkBuild</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../index.html">지원</a>
+      <a href="ko.html" aria-current="page">개인정보 처리방침</a>
+    </nav>
+  </header>
+  <nav aria-label="Language"><a href="index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+<a href="zh-Hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="en.html" lang="en" hreflang="en">English</a>
+<a href="ja.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ko.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+<a href="de.html" lang="de" hreflang="de">Deutsch</a>
+<a href="fr.html" lang="fr" hreflang="fr">Français</a></nav>
+  <main>
+    <h1>SparkBuild · 개인정보 처리방침</h1>
+    <p class="date">업데이트 및 시행일: 2026년 11월 26일</p>
+    <p>SparkBuild는 JQ-Miao가 개발하고 운영합니다. 이 정책은 개인 도구를 만들고 실행할 때 SparkBuild가 정보를 처리하는 방법을 설명합니다. 연락처: sparkbuild2026@outlook.com. SparkBuild 계정 등록은 필요하지 않습니다. 설정에서 오프라인으로도 이 정책을 읽을 수 있습니다.</p>
+    <section aria-labelledby="storage"><h2 id="storage">기기 내 정보와 API 키</h2><p>작품, 소스 코드, 개발 대화, 버전 기록, 도구의 업무 기록 및 선택한 미디어는 기기에 저장됩니다. 환경설정은 시스템 설정 저장소를 사용합니다. iOS에서는 AI API 키가 키체인에 저장되고, Android에서는 Android Keystore에 저장됩니다. 키는 요청 인증을 위해 선택한 AI 엔드포인트로 전송됩니다. 호스트는 자체 AI 키를 도구 페이지에 제공하지 않습니다.</p>
+<p>SparkBuild에는 클라우드 동기화 기능이 없습니다. 시스템 설정과 사용자의 선택에 따라 시스템 백업(iOS 백업 또는 Android 백업 등) 및 내보낸 파일에 기기 내 데이터가 포함될 수 있습니다.</p></section><section aria-labelledby="ai"><h2 id="ai">AI 서비스로 전송하는 정보</h2><p>처음 내용을 보내기 전에 수신 서비스 주소, 데이터 종류와 목적을 표시하고 명시적 동의를 요청합니다. 창작 대화와 각 작품은 별도로 동의해야 하며 기존 일반 AI 권한으로 대체할 수 없습니다.</p>
+<p>생성, 수정 또는 복구 요청을 보내면 SparkBuild는 필요에 따라 지시 사항, 관련 대화 기록, 프로젝트 정보, 소스 코드, 도구 실행 결과 및 선택한 이미지를 설정된 AI 엔드포인트로 전송합니다. 복구 맥락에는 실행 오류 및 진단 정보가 포함될 수 있습니다. 도구의 AI 사용을 허용하면 도구가 선택한 메시지와 이미지를 이 엔드포인트로 보낼 수 있습니다. 입력에는 사용자가 제공한 개인정보가 포함될 수 있습니다. 대화 이미지는 다시 인코딩하여 GPS 태그를 포함한 원본 EXIF 메타데이터를 제거하지만, 눈에 보이는 내용으로 사람이나 장소를 식별할 수 있습니다.</p>
+<p>DeepSeek, Anthropic/Claude, OpenAI, Google/Gemini 및 Cursor를 지원합니다. 사용자 지정 URL을 사용하면 요청과 인증 정보가 설정한 서버 또는 프록시로 전송됩니다. 내장 AI 요청 경로는 DeepSeek를 사용하며 요청 분리 및 남용 방지를 위해 설치별 무작위 식별자를 포함합니다. 광고 식별자는 아닙니다. 각 엔드포인트는 IP 주소 등의 일반 네트워크 정보도 받습니다.</p>
+<p>동의는 이 서비스 주소와 용도에 적용됩니다. 주소를 바꾸면 다시 동의해야 합니다. 설정 → AI 설정 → AI 데이터 공유에서 동의를 철회할 수 있습니다. 철회하면 이후 요청은 중단되지만 이미 전송된 데이터는 회수할 수 없습니다.</p></section><section aria-labelledby="permissions"><h2 id="permissions">시스템 권한과 민감정보</h2><p>도구에 필요한 권한만, 사용 중인 플랫폼에서 실제로 제공되는 범위 내에서 사용하세요. 카메라, 마이크, 선택한 사진과 파일은 시스템 화면과 해당 승인을 사용하며 필요할 때만 요청합니다. iOS에서는 선택한 연락처와 미리 알림도 시스템 화면을 사용합니다. 사진 저장은 추가 전용 권한을 요청합니다. 일정 추가는 시스템 편집기에서 확인하며 캘린더 읽기 권한을 요청하거나 시스템 일정 목록, 수정, 삭제를 제공하지 않습니다. Android에서는 필요할 때 알림, 정확한 알람, 생체 인식 잠금 해제, 데이터 동기화용 포그라운드 서비스도 요청할 수 있습니다. 이 Android 버전은 연락처, 캘린더 또는 시스템 미리 알림 접근을 요청하지 않습니다. 이 버전은 건강, 동작 또는 위치 접근을 제공하지 않습니다. 권한을 철회해도 저장된 정보는 지워지지 않습니다.</p>
+<p>iOS에서는 OCR과 이미지 분석을 Apple Vision으로 기기에서 처리합니다. 번역은 Apple 기기 내 번역을 사용하며 필요한 언어를 다운로드합니다. 음성 인식은 지원 시 기기에서 처리하고 그 외에는 Apple이 온라인으로 오디오를 처리할 수 있습니다. Face ID와 Touch ID는 인증 결과만 반환하며 생체 인식 템플릿은 제공하지 않습니다. Android에서는 이미지 및 촬영 기능이 Android 시스템 화면과 앱에 포함된 기기 내 기능을 사용합니다. 생체 인증은 통과 또는 실패 결과만 반환하며 생체 인식 템플릿은 제공하지 않습니다. 민감한 정보를 공유하기 전에 도구 동작을 확인하세요.</p></section><section aria-labelledby="surfaces"><h2 id="surfaces">위젯, 내보내기 및 외부 콘텐츠</h2><p>iOS에서는 위젯과 실시간 현황이 선택한 카드 내용을 사용하며 앱과 확장 기능은 iOS App Group으로 필요한 데이터를 공유합니다. 내용이 홈 화면이나 잠금 화면에 나타날 수 있습니다. Android에서는 홈 화면 위젯이 선택한 카드 내용을 사용하며 홈 화면에 나타날 수 있습니다. 민감정보를 추가하기 전에 공개 범위를 고려하세요.</p>
+<p>소스 ZIP 내보내기에는 코드, 작품 설명, 설계 메모 및 선택한 아이콘(잘라낸 사진 포함)이 포함됩니다. 도구 업무 기록, 도구에 저장한 미디어, 권한, 개발 대화 및 버전 기록은 제외됩니다. 다른 내보내기, 공유 또는 인쇄에는 선택한 내용이 포함될 수 있습니다. 도구는 외부 리소스를 불러오거나 서비스를 호출하거나 링크를 열 수 있으며 해당 대상은 요청과 도구가 보내는 데이터를 받습니다.</p></section><section aria-labelledby="network"><h2 id="network">네트워크 요청과 진단 정보</h2><p>앱은 Tencent Cloud COS에서 버전 및 구성 정보를 가져옵니다. 호스팅 업체는 IP 주소 등의 일반 요청 정보를 받으며 이 구성 요청에는 작품의 소스나 대화가 포함되지 않습니다. 외부 의존성 확인 시에도 해당 리소스 호스트에 접속합니다.</p>
+<p>SparkBuild는 광고, 타사 분석 또는 타사 자동 충돌 보고 SDK를 통합하지 않습니다. 개인정보를 판매하거나 앱 간 광고 추적에 사용하지 않습니다. 기기 내 운영 로그에 오류, 제공업체 및 모델 정보, 요청 통계가 기록될 수 있습니다. 개발 빌드는 요청 및 응답 내용을 개발 콘솔에 출력할 수도 있습니다. 진단 정보는 개발자에게 자동 전송되지 않습니다. AI 복구나 이메일 지원으로 제출한 정보는 해당 수신자에게 전송됩니다.</p></section><section aria-labelledby="purchases"><h2 id="purchases">선택적 후원 구매</h2><p>개발자에게 커피 한 잔을 후원하기로 선택하면 사용 중인 플랫폼의 스토어가 앱 내 결제를 처리합니다. iOS에서는 Apple이 StoreKit을 통해, Android에서는 Google Play가 Google Play 결제를 통해 처리합니다. SparkBuild는 기기에서 상품 및 거래 정보를 사용하여 현지 가격을 표시하고 구매를 검증하며 거래를 완료합니다. 앱은 카드 정보나 스토어 계정 인증 정보를 받지 않으며 구매 기록을 개발자 서버에 업로드하지 않습니다. Apple 또는 Google은 각자의 개인정보 처리방침에 따라 결제 정보를 처리합니다. 후원은 선택 사항이며 기능이나 AI 이용 한도를 추가하지 않고 구독을 생성하지 않습니다.</p></section><section aria-labelledby="sharing"><h2 id="sharing">수신자, 처리 지역 및 제공업체의 보관</h2><p>AI 요청, 시스템 온라인 서비스, 도구의 외부 콘텐츠, 선택한 내보내기 또는 지원 이메일을 위해 관련 정보가 기기 밖으로 전송될 수 있습니다. AI 제공업체, 설정한 서버나 프록시, Apple 또는 Google(사용 중인 플랫폼의 시스템 및 결제 서비스), 리소스 호스트 및 이메일 제공업체는 각자의 약관 및 개인정보 처리방침에 따라 받은 정보를 처리합니다. 처리가 거주 국가나 지역 외부에서 이루어질 수 있습니다.</p>
+<p>보관 기간, 보안, 재위탁 및 모델 학습에 사용될 가능성은 서비스, 계정 설정 및 계약에 따라 다릅니다. SparkBuild는 모든 엔드포인트에 대해 무보관 또는 학습 미사용을 보장할 수 없습니다. 개인정보나 기밀정보를 보내기 전에 해당 제공업체의 약관을 확인하세요. SparkBuild는 전체 사진 보관함, 주소록 또는 모든 작품을 이들 서비스에 자동 전송하지 않습니다.</p></section><section aria-labelledby="retention"><h2 id="retention">보관 기간과 삭제</h2><p>기기 내 정보는 일반적으로 직접 삭제할 때까지 보관합니다. 작품을 휴지통으로 옮겨도 데이터는 유지되며 영구 삭제하면 해당 작업 공간, 기록, 미디어, 개발 첨부 파일 및 웹 저장소를 제거합니다. iOS에서는 시스템 계정에 작성한 캘린더 일정 및 미리 알림을 캘린더나 미리 알림 앱에서 직접 관리해야 합니다. 내보내거나 공유한 사본과 백업은 별도로 삭제해야 합니다.</p>
+<p>저장한 AI 인증 정보를 지우려면 필요에 따라 앱 제거 전에 AI 설정에서 삭제하세요. iOS에서는 키체인 항목이 앱을 제거해도 남을 수 있습니다. Android에서는 Keystore에 저장된 인증 정보가 보통 앱을 제거할 때 함께 삭제됩니다. 앱 제거는 AI 또는 이메일 제공업체가 받은 사본의 삭제 요청이 아닙니다. 해당 보관 규칙이 적용되므로 제공업체에 삭제를 요청하세요. 지원 이메일은 요청 처리와 적용 법률상 의무에 필요한 기간 보관하며 더 이상 필요하지 않으면 삭제합니다.</p></section><section aria-labelledby="rights"><h2 id="rights">선택권, 권리 및 연락처</h2><p>기기 내 콘텐츠를 확인·편집하고 소스를 내보내며 작품을 영구 삭제하고 AI 엔드포인트를 바꾸거나 저장된 인증 정보를 제거하고 권한을 철회할 수 있습니다. 이 정책을 읽거나 AI 및 선택 권한에 의존하지 않는 기존 기기 내 콘텐츠에 접근할 때는 해당 기능을 활성화할 필요가 없습니다.</p>
+<p>이메일을 보내면 JQ-Miao는 이메일 주소, 메일 앱에 포함된 이름, 본문 및 선택한 첨부 파일을 받으며 답변, 문제 해결 및 개인정보 요청 처리에 사용합니다. API 키나 불필요한 민감정보는 보내지 마세요. 적용 법률에 따라 접근, 정정, 삭제, 처리 제한, 이의 제기, 이동권 또는 동의 철회를 요청하고 관할 기관에 민원을 제기할 수 있습니다. sparkbuild2026@outlook.com으로 연락하면 적용 법률에 따라 답변하며 합리적인 본인 확인을 요청할 수 있습니다. 당사가 관리하는 정보만 처리할 수 있으며 타사 사본은 해당 제공업체에 요청해야 할 수 있습니다.</p>
+<p>동의는 이 서비스 주소와 용도에 적용됩니다. 주소를 바꾸면 다시 동의해야 합니다. 설정 → AI 설정 → AI 데이터 공유에서 동의를 철회할 수 있습니다. 철회하면 이후 요청은 중단되지만 이미 전송된 데이터는 회수할 수 없습니다.</p></section><section aria-labelledby="security"><h2 id="security">정보 보안</h2><p>SparkBuild는 플랫폼 샌드박스(iOS 샌드박스 또는 Android 앱 샌드박스), iOS 키체인 또는 Android Keystore, 시스템 권한 제어 및 내장 네트워크 엔드포인트의 HTTPS로 정보 보호를 돕습니다. 도구 저장소는 작품별로 분리됩니다. 어떤 저장·전송 방식도 완전히 안전하지 않습니다. 사용자 지정 엔드포인트나 가져오거나 생성한 도구의 보안 특성은 다를 수 있으므로 실행, 허용 및 공유하는 내용을 확인하세요.</p></section><section aria-labelledby="children"><h2 id="children">아동 및 미성년자</h2><p>SparkBuild는 아동을 위해 특별히 설계된 서비스가 아닙니다. 미성년자는 적절한 보호자 지도 아래 사용하고 연결된 서비스의 연령 요건을 준수해야 합니다. 아동이 필요한 승인 없이 개발자에게 개인정보를 제공했다고 생각하면 연락해 주세요. 법률에 따라 검토하고 당사가 관리하는 정보를 삭제하겠습니다.</p></section><section aria-labelledby="changes"><h2 id="changes">정책 변경</h2><p>기능이나 정보 처리 방식이 바뀌면 이 정책을 업데이트합니다. 설정에서 현재 정책과 시행일을 확인할 수 있습니다. 중요한 변경에 대해 적용 법률이 통지 또는 동의를 요구하면 필요한 통지를 하거나 동의를 받겠습니다.</p></section>
+    <section><h2>서비스 제공업체의 개인정보 처리방침</h2><ul><li><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noreferrer">DeepSeek</a></li>
+<li><a href="https://www.anthropic.com/legal/privacy" rel="noreferrer">Anthropic / Claude</a></li>
+<li><a href="https://openai.com/policies/privacy-policy/" rel="noreferrer">OpenAI</a></li>
+<li><a href="https://policies.google.com/privacy" rel="noreferrer">Google / Gemini</a></li>
+<li><a href="https://cursor.com/privacy" rel="noreferrer">Cursor</a></li>
+<li><a href="https://www.tencentcloud.com/document/product/301/17345" rel="noreferrer">Tencent Cloud</a></li>
+<li><a href="https://www.apple.com/legal/privacy/" rel="noreferrer">Apple</a></li>
+<li><a href="https://policies.google.com/privacy" rel="noreferrer">Google Play</a></li>
+<li><a href="https://privacy.microsoft.com/privacystatement" rel="noreferrer">Microsoft / Outlook</a></li></ul></section>
+    <p><a href="mailto:sparkbuild2026@outlook.com">sparkbuild2026@outlook.com</a></p>
+  </main>
+</body>
+</html>
